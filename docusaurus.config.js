@@ -43,7 +43,7 @@ module.exports = {
     announcementBar: {
       id: "announcement-bar",
       content:
-        '🎉 Beaver Builder Black Friday is here! <a href="https://www.wpbeaverbuilder.com/black-friday-2026/" target="_blank" rel="noopener">Read the details.</a>',
+        '🎉 Cyber Monday Last Day 50% off! <a href="https://www.wpbeaverbuilder.com/black-friday-2026/" target="_blank" rel="noopener">Read the details.</a>',
       backgroundColor: "#010101",
       textColor: "#ffffff",
       isCloseable: true,
